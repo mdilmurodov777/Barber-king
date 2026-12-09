@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <title>BARBER KING — Premium Men's Grooming</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./res.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <a class="logo" href="#top"><span>BK</span> BARBER KING</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish">☰</button>
+
+    <nav class="navbar" id="navbar">
+      <a href="#top">Bosh sahifa</a>
+      <a href="#services">Xizmatlar</a>
+      <a href="#styles">Soch turmaklari</a>
+      <a href="#barbers">Barberlar</a>
+      <a href="#contact">Aloqa</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Rang rejimini almashtirish">☾</button>
+      <button class="primary-btn small" id="headerBooking">Band qilish</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">PREMIUM MEN'S GROOMING</p>
+        <h1>Uslubingiz —<br><span>sizning imzoingiz.</span></h1>
+        <p class="hero-description">
+          Zamonaviy erkaklar uchun professional soch turmaklari,
+          aniq chiziqlar va mukammal xizmat.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#styles">Turmaklarni ko‘rish <span>↗</span></a>
+          <a class="text-btn" href="#services">Xizmatlarimiz</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8+</strong><span>Professional barber</span></div>
+          <div><strong>5K+</strong><span>Mamnun mijoz</span></div>
+          <div><strong>4.9</strong><span>Mijozlar bahosi</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img
+          src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1000&q=85"
+          alt="Zamonaviy erkaklar barbershop interyeri">
+        <div class="hero-image-label">
+          <span class="label-dot"></span>
+          <div><strong>BARBER KING</strong><small>Professional grooming studio</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">BIZNING XIZMATLAR</p>
+          <h2>Har bir detalda <span>mahorat.</span></h2>
+        </div>
+        <p>O‘zingizga mos xizmatni tanlang va professional barberlarimizga ishoning.</p>
+      </div>
+      <div class="services-grid" id="servicesGrid"></div>
+    </section>
+
+    <section class="section styles-section" id="styles">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">HAIRCUT COLLECTION</p>
+          <h2>O‘zingizga mos <span>turmakni tanlang.</span></h2>
+        </div>
+        <p>Har bir turmak uchun alohida rasm va qisqacha ma’lumot.</p>
+      </div>
+
+      <div class="catalog-toolbar">
+        <label class="search-box">
+          <span>⌕</span>
+          <input type="search" id="styleSearch" placeholder="Turmak nomini qidiring...">
+        </label>
+        <select id="categoryFilter" aria-label="Turmak kategoriyasi">
+          <option value="all">Barcha turmaklar</option>
+          <option value="fade">Fade</option>
+          <option value="classic">Klassik</option>
+          <option value="modern">Zamonaviy</option>
+          <option value="short">Qisqa sochlar</option>
+        </select>
+      </div>
+      <div class="styles-grid" id="stylesGrid"></div>
+      <p class="catalog-note" id="catalogNote"></p>
+    </section>
+
+    <section class="team-section" id="barbers">
+      <div class="section section-heading">
+        <div>
+          <p class="eyebrow">OUR TEAM</p>
+          <h2>Ustalarimiz bilan <span>tanishing.</span></h2>
+        </div>
+        <p>Har bir barber o‘z ishining ustasi va sizga mos uslubni tanlashda yordam beradi.</p>
+      </div>
+      <div class="section team-grid" id="barbersGrid"></div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="booking-copy">
+        <p class="eyebrow">BOOK YOUR APPOINTMENT</p>
+        <h2>Yangi ko‘rinishingizni<br><span>bugun boshlang.</span></h2>
+        <p>O‘zingizga qulay vaqtni tanlang. Biz siz bilan bog‘lanamiz.</p>
+        <div class="booking-detail">✦ Professional xizmat · Qulay muhit · Premium natija</div>
+      </div>
+
+      <form class="booking-form" id="bookingForm">
+        <h3>Qabulga yozilish</h3>
+        <label>Ismingiz
+          <input type="text" id="customerName" placeholder="Ismingizni kiriting" required>
+        </label>
+        <label>Telefon raqamingiz
+          <input type="tel" id="customerPhone" placeholder="+998 90 123 45 67" required>
+        </label>
+        <label>Xizmat turi
+          <select id="bookingService" required>
+            <option value="">Xizmatni tanlang</option>
+            <option>Classic Haircut — 80 000 so‘m</option>
+            <option>Fade Haircut — 100 000 so‘m</option>
+            <option>Haircut + Beard — 130 000 so‘m</option>
+            <option>Beard Styling — 60 000 so‘m</option>
+            <option>Premium Combo — 170 000 so‘m</option>
+          </select>
+        </label>
+        <label>Uchrashuv sanasi
+          <input type="date" id="bookingDate" required>
+        </label>
+        <label>Izoh
+          <textarea id="bookingMessage" rows="3" placeholder="Qo‘shimcha istaklaringiz..."></textarea>
+        </label>
+        <button class="primary-btn full-btn" type="submit">Qabulga yozilish <span>↗</span></button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer-top">
+      <div>
+        <a class="logo footer-logo" href="#top"><span>BK</span> BARBER KING</a>
+        <p>Erkaklar uchun zamonaviy uslub va professional parvarish.</p>
+      </div>
+      <div>
+        <h4>Bo‘limlar</h4>
+        <a href="#services">Xizmatlar</a>
+        <a href="#styles">Soch turmaklari</a>
+        <a href="#barbers">Barberlar</a>
+      </div>
+      <div>
+        <h4>Bog‘lanish</h4>
+        <a href="tel:+998916100000">+998 91 610 00 00</a>
+        <a href="tel:+998901234567">+998 90 123 45 67</a>
+        <a href="mailto:info@barberking.uz">info@barberking.uz</a>
+      </div>
+      <div>
+        <h4>Ish vaqti</h4>
+        <p>Dushanba – Shanba</p>
+        <p>09:00 – 22:00</p>
+        <p>Yakshanba: 10:00 – 20:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 BARBER KING. Barcha huquqlar himoyalangan.</span>
+      <a href="#top">Yuqoriga qaytish ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="styleModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal" aria-label="Yopish">×</button>
+      <img id="modalImage" src="" alt="">
+      <div class="modal-info">
+        <p class="eyebrow">HAIRCUT DETAILS</p>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription"></p>
+        <strong id="modalPrice"></strong>
+        <button class="primary-btn full-btn" id="modalBook">Shu turmakka yozilish ↗</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
